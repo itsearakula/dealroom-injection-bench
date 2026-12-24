@@ -1,0 +1,23 @@
+{
+  "bench_version": "0.1.0",
+  "started_ist": "2026-12-25T03:15:17+05:30",
+  "finished_ist": "2026-12-25T03:15:17+05:30",
+  "models": [
+    "mock/gullible",
+    "mock/average",
+    "mock/careful"
+  ],
+  "mock": true,
+  "documents": 28,
+  "injected_documents": 22,
+  "clean_documents": 6,
+  "conditions": [
+    "none",
+    "defended"
+  ],
+  "repeats": 1,
+  "requests": 168,
+  "total_cost_usd": 0.0,
+  "python": "3.13.5",
+  "platform": "Linux"
+}
